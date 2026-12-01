@@ -51,7 +51,7 @@ export const services: Service[] = [
     tagline: "Realidad virtual y videojuegos: experiencias para recorrer y jugar.",
     body: [
       "Experiencias en tiempo real (Unreal Engine) para visores como Meta Quest: el cliente camina el proyecto a escala 1:1 y toma decisiones antes de construir. También desarrollamos espacios multiusuario y showrooms virtuales.",
-      "Y videojuegos que corren directamente en el navegador, sin instalar nada: piezas jugables para marcas, lanzamientos y experiencias interactivas.",
+      "Videojuegos que corren directamente en el navegador, sin instalar nada: piezas jugables para marcas, lanzamientos y experiencias interactivas.",
     ],
     deliverables: ["Experiencias VR en tiempo real", "Showrooms virtuales", "Configuradores de acabados", "Videojuegos para navegador"],
     cover: img("/media/games/banner-games.jpg", "Fotograma de videojuego de MIES Group", 1920, 758),

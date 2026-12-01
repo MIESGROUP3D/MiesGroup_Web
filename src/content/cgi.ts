@@ -9,6 +9,8 @@ import type { MediaImage } from "./types";
  * El banner de la categoría es una copia del video de Bunny de esa página.
  */
 export type CgiVideo = { id: string; title: string; seconds: number; poster: MediaImage; vertical?: boolean };
+/** Video de catálogo (VR/Juegos): además, etiqueta de tipo y descripción. */
+export type CatalogVideo = CgiVideo & { tag: string; text: string };
 
 const v = (id: string, seconds: number, es: string, en: string, vertical = false) => ({ id, seconds, title: { es, en }, vertical });
 

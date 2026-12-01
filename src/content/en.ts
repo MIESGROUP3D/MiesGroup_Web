@@ -47,7 +47,7 @@ export const servicesEn: Record<ServiceSlug, { name?: string; tagline: string; b
     tagline: "Virtual reality and video games: experiences to walk through and play.",
     body: [
       "Real-time experiences (Unreal Engine) for headsets like Meta Quest: clients walk the project at 1:1 scale and make decisions before building. We also build multi-user spaces and virtual showrooms.",
-      "And video games that run right in the browser, no install needed: playable pieces for brands, launches and interactive experiences.",
+      "Video games that run right in the browser, no install needed: playable pieces for brands, launches and interactive experiences.",
     ],
     deliverables: ["Real-time VR experiences", "Virtual showrooms", "Finish configurators", "Browser video games"],
     coverAlt: "Office tower at night with an illuminated facade",
